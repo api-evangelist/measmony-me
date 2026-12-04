@@ -64,5 +64,104 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Alpha Sim Lab is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://alpha.measmony.me
+Alpha Sim Lab provides Sim Lab, a zero‑hallucination pre‑trade risk firewall for AI trading agents. It offers quantitative intelligence layers that evaluate trade ideas, enforce safety limits, and supply market regime insights. The service is accessed via JSON‑RPC over HTTP or Server‑Sent Events, with optional x402 payment extensions. Documentation, API reference, and llms.txt are hosted on the alpha.measmony.me domain. The platform emphasizes transparent pricing, idempotent calls, and real‑time on‑chain telemetry to protect principals.
+
+**Areas:** Company · AI · Trading · Risk-Management · FinTech · Pre-Trade
+
+## Alpha Sim Lab on APIs.io
+
+Everything profiled for Alpha Sim Lab is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/measmony-me/](https://apis.io/providers/measmony-me/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Sim Lab Alpha Intelligence API](https://apis.io/apis/measmony-me/sim-lab-alpha-intelligence-api/) — Real-time quantitative risk gating, macro regime classification, and trap shield execution telemetry for autonomous agents.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Alpha Sim Lab Agentic Access](https://apis.io/agentic-access/measmony-me/measmony-me-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alpha Sim Lab API Rules](https://apis.io/rules/measmony-me/measmony-me-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Alpha Sim Lab Domain Security](https://apis.io/security/measmony-me/measmony-me-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://alpha.measmony.me)
+- [Documentation](https://alpha.measmony.me/llms.txt)
+- [API reference](https://alpha.measmony.me/openapi.json)
+
+## API Evangelist rating
+
+**Kin Score 17.7** — emerging · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 0.0 |
+
+**Agent readiness 36.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | self |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 9.5** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/measmony-me/](https://apis.io/providers/measmony-me/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Alpha Sim Lab: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/measmony-me/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
